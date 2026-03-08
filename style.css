@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+.navbar {
+  background: #202020;
+  color: white;
+  padding: 15px 20px;
+}
+
+.container {
+  display: flex;
+  padding: 30px;
+}
+
+/* Video utama */
+.main-video {
+  flex: 3;
+}
+
+.main-video video {
+  width: 980px;
+  height: 563px;
+  background: black;
+}
+
+.main-video h3 {
+  margin-top: 10px;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1.2;
+  max-height: 563px;
+  overflow-y: auto;
+}
+
+.video-item {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.video-item video {
+  width: 330px;
+  height: 190px;
+  object-fit: cover;
+  background: #ccc;
+  border-radius: 8px;
+}
+
+.video-item h4 {
+  font-size: 14px;
+  margin: 15px 0 2px;
+}
+
+.video-item span {
+  font-size: 12px;
+  color: gray;
+}
+
+.video-item .title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Scrollbar */
+.sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 10px;
+}
+.foto {
+  margin-top: 20px;
+}
